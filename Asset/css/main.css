@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: auto;
+}
+.container-fluid {
+    margin: 0 70px 0 70px;
+    height: 40px;
+}
+.navbar{
+    border-bottom: 1px solid rgb(155, 135, 135);
+}
+.navbar-brand img{
+    width: 50px;
+}
+.d-flex p {
+    margin-top: 15px;
+    color: black;
+    font-size: 15px;
+}
+.d-flex {
+    gap: 30px;
+}
+.collapse ul li a{
+    font-size: 15px;
+    color: rgb(182, 172, 172);
+}
+.collapse ul li a:hover {
+    color: rgb(0, 0, 0);
+}
+.d-flex .btn{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.all{
+    text-align: center;
+}
+.webflow{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    border: 1px solid rgb(99, 80, 80);
+    width: 15%;
+    margin: auto;
+    margin-top: 90px;
+    margin-bottom: -80px;
+}
+.webflow img{
+    width: 40px;
+}
+.webflow p{
+    padding-top: 17px;
+}
+.discover h1{
+    font-size: 50px;
+    margin-top: 90px;
+    font-weight: bold;
+}
+.discover p{
+    margin-top: 20px;
+    color: rgb(158, 151, 142);
+    font-size: 15px;
+}
+.discover span{
+    color: blue;
+}
+.search input{
+    width: 500px;
+    padding: 5px;
+    margin-bottom: 20px;
+    border-radius: 3px;
+}
+.buttom button{
+    margin-left: 2px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 3px;
+}
+.yeah{
+    margin: auto;
+}
